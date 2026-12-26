@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 
-from src.config import CAPTCHA_SOLVER_API_KEY, CAPTCHA_SOLVER_URL
+from .config import CAPTCHA_SOLVER_API_KEY, CAPTCHA_SOLVER_URL
 
 API_KEY =  CAPTCHA_SOLVER_API_KEY
 URL = CAPTCHA_SOLVER_URL
