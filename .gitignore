@@ -1,0 +1,17 @@
+.env
+Env
+venv
+env
+__pycache__
+site_data/*
+*.txt
+*.log
+logs/*
+tempCodeRunnerFile.py
+
+junk/*
+captcha_img
+*/.png
+
+
+nepse_bot.db
