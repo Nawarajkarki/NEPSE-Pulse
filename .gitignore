@@ -12,6 +12,6 @@ tempCodeRunnerFile.py
 junk/*
 captcha_img
 */.png
-
+*.egg-info/
 
 nepse_bot.db
