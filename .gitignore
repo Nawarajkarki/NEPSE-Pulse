@@ -16,3 +16,9 @@ captcha_img
 
 IDEAS
 nepse_bot.db
+
+# Python & Alembic caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+migrations/__pycache__/
