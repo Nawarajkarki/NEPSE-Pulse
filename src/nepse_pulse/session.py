@@ -3,7 +3,7 @@ from playwright.async_api import Page, async_playwright
 from playwright_stealth import Stealth
 
 from .config import *
-# from .session_managerimport update_session
+from .session_manager import update_session
 from .captcha_solver import captcha_solver
 from .exceptions import *
 
@@ -147,7 +147,7 @@ async def get_authenticated_session(keep_browser: bool = False) -> dict:
         }
         session_ready = True
 
-        # await update_session(result)
+        await update_session(result)
         return result
 
     finally:
