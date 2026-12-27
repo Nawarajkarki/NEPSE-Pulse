@@ -22,3 +22,10 @@ class MaxCaptchaRetriesExceeded(AuthenticationError):
             f"Login failed after {max_attempts} attempts. Persistent CAPTCHA solving issues.",
             fatal=False  # Could be temporary (e.g., low balance, bad image)
         )
+class PasswordExpiredError(AuthenticationError):
+    """All login attempts failed due to persistent CAPTCHA issues"""
+    def __init__(self, max_attempts: int):
+        super().__init__(
+            f"Password has expired, need to change password.",
+            fatal=False  # Could be temporary (e.g., low balance, bad image)
+        )
